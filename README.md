@@ -46,3 +46,11 @@ Wobot/
 
 
 ## 📂 Project Structure
+Wobot/
+│── index.html
+│── style.css
+│── /images
+│ ├── logo.png
+│ ├── product1.jpg
+│ ├── product2.jpg
+│── README.md
